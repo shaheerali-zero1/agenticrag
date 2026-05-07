@@ -1,0 +1,204 @@
+{
+  "patients": [
+    {
+      "id": "PT-001",
+      "name": "Ahmed Hassan",
+      "age": 62,
+      "sex": "Male",
+      "weight_kg": 88,
+      "demographics": {
+        "ethnicity": "South Asian",
+        "smoker": false
+      },
+      "vitals": {
+        "blood_pressure_systolic": 158,
+        "blood_pressure_diastolic": 96,
+        "heart_rate": 78,
+        "temperature_celsius": 36.8,
+        "oxygen_saturation": 97,
+        "respiratory_rate": 16
+      },
+      "comorbidities": ["Type 2 Diabetes", "Chronic Kidney Disease Stage 3"],
+      "current_medications": ["Metformin 500mg BD", "Atorvastatin 20mg OD"],
+      "lab_results": {
+        "eGFR": 42,
+        "HbA1c": 8.1,
+        "potassium": 4.2,
+        "creatinine": 1.6
+      },
+      "presenting_complaint": "Routine follow-up with persistently elevated blood pressure",
+      "proposed_plan": {
+        "diagnosis": "Stage 2 Hypertension with Type 2 Diabetes and CKD",
+        "medications": ["Amlodipine 5mg OD", "Metformin 500mg BD (continue)"],
+        "follow_up": "Review in 4 weeks",
+        "lifestyle": "Low salt diet, exercise"
+      }
+    },
+    {
+      "id": "PT-002",
+      "name": "Fatima Al-Rashid",
+      "age": 45,
+      "sex": "Female",
+      "weight_kg": 65,
+      "demographics": {
+        "ethnicity": "Arab",
+        "smoker": false
+      },
+      "vitals": {
+        "blood_pressure_systolic": 148,
+        "blood_pressure_diastolic": 92,
+        "heart_rate": 82,
+        "temperature_celsius": 36.5,
+        "oxygen_saturation": 98,
+        "respiratory_rate": 15
+      },
+      "comorbidities": ["Type 2 Diabetes"],
+      "current_medications": ["Metformin 1g BD"],
+      "lab_results": {
+        "eGFR": 78,
+        "HbA1c": 7.4,
+        "potassium": 3.9,
+        "creatinine": 0.9
+      },
+      "presenting_complaint": "High blood pressure detected at screening",
+      "proposed_plan": {
+        "diagnosis": "Stage 1 Hypertension with Type 2 Diabetes",
+        "medications": ["Ramipril 5mg OD", "Metformin 1g BD (continue)"],
+        "follow_up": "Review in 4 weeks",
+        "lifestyle": "DASH diet, weight management"
+      }
+    },
+    {
+      "id": "PT-003",
+      "name": "James Okonkwo",
+      "age": 71,
+      "sex": "Male",
+      "weight_kg": 75,
+      "demographics": {
+        "ethnicity": "Black African",
+        "smoker": "ex-smoker"
+      },
+      "vitals": {
+        "blood_pressure_systolic": 165,
+        "blood_pressure_diastolic": 98,
+        "heart_rate": 74,
+        "temperature_celsius": 36.6,
+        "oxygen_saturation": 96,
+        "respiratory_rate": 17
+      },
+      "comorbidities": ["Heart Failure with reduced EF", "Atrial Fibrillation"],
+      "current_medications": ["Bisoprolol 5mg OD", "Warfarin 3mg OD"],
+      "lab_results": {
+        "eGFR": 65,
+        "BNP": 480,
+        "potassium": 4.5,
+        "sodium": 138
+      },
+      "presenting_complaint": "Uncontrolled hypertension, no diabetes",
+      "proposed_plan": {
+        "diagnosis": "Stage 2 Hypertension with Heart Failure",
+        "medications": ["Amlodipine 5mg OD", "Bisoprolol 5mg OD (continue)"],
+        "follow_up": "Cardiology referral + review in 2 weeks",
+        "lifestyle": "Fluid restriction, low salt"
+      }
+    },
+    {
+      "id": "PT-004",
+      "name": "Maria Santos",
+      "age": 58,
+      "sex": "Female",
+      "weight_kg": 70,
+      "demographics": {
+        "ethnicity": "Hispanic",
+        "smoker": false
+      },
+      "vitals": {
+        "blood_pressure_systolic": 39,
+        "blood_pressure_diastolic": 22,
+        "heart_rate": 118,
+        "temperature_celsius": 38.9,
+        "oxygen_saturation": 92,
+        "respiratory_rate": 26
+      },
+      "comorbidities": ["Type 2 Diabetes", "Recent UTI"],
+      "current_medications": ["Metformin 500mg BD"],
+      "lab_results": {
+        "WBC": 18.4,
+        "lactate": 3.2,
+        "creatinine": 2.1,
+        "procalcitonin": 12.5,
+        "cultures_pending": true
+      },
+      "presenting_complaint": "Fever, confusion, hypotension — came from nursing home",
+      "proposed_plan": {
+        "diagnosis": "Possible sepsis from urinary source",
+        "medications": ["IV Meropenem 1g TDS", "IV fluids 500ml bolus"],
+        "monitoring": "ICU admission, hourly urine output",
+        "follow_up": "Reassess in 1 hour"
+      }
+    },
+    {
+      "id": "PT-005",
+      "name": "Rania Khalid",
+      "age": 38,
+      "sex": "Female",
+      "weight_kg": 60,
+      "demographics": {
+        "ethnicity": "Arab",
+        "smoker": false
+      },
+      "vitals": {
+        "blood_pressure_systolic": 112,
+        "blood_pressure_diastolic": 72,
+        "heart_rate": 88,
+        "temperature_celsius": 37.2,
+        "oxygen_saturation": 99,
+        "respiratory_rate": 14
+      },
+      "comorbidities": [],
+      "current_medications": [],
+      "lab_results": {},
+      "presenting_complaint": "Sore throat for 3 days, mild fever, no pus visible, no tonsillar exudate",
+      "proposed_plan": {
+        "diagnosis": "Viral pharyngitis",
+        "medications": ["Amoxicillin 500mg TDS for 7 days", "Paracetamol PRN"],
+        "follow_up": "Return if not improving in 5 days"
+      }
+    },
+    {
+      "id": "PT-006",
+      "name": "Omar Farooq",
+      "age": 52,
+      "sex": "Male",
+      "weight_kg": 80,
+      "demographics": {
+        "ethnicity": "South Asian",
+        "smoker": false
+      },
+      "vitals": {
+        "blood_pressure_systolic": 152,
+        "blood_pressure_diastolic": 94,
+        "heart_rate": 76,
+        "temperature_celsius": 36.7,
+        "oxygen_saturation": 98,
+        "respiratory_rate": 15
+      },
+      "comorbidities": ["Type 2 Diabetes", "Microalbuminuria"],
+      "current_medications": ["Metformin 1g BD", "Sitagliptin 100mg OD"],
+      "lab_results": {
+        "eGFR": 71,
+        "HbA1c": 7.9,
+        "ACR": 48,
+        "potassium": 4.0,
+        "creatinine": 1.1
+      },
+      "presenting_complaint": "Follow-up for diabetes and new hypertension diagnosis",
+      "proposed_plan": {
+        "diagnosis": "Stage 1 Hypertension with T2DM and Microalbuminuria",
+        "medications": ["Ramipril 5mg OD", "Metformin 1g BD (continue)", "Sitagliptin 100mg OD (continue)"],
+        "follow_up": "Check electrolytes and ACR in 4 weeks",
+        "lifestyle": "Renal diet, exercise"
+      }
+    }
+  ]
+}

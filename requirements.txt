@@ -1,0 +1,18 @@
+# Clinical Guideline Compliance Auditor — Dependencies
+# Install with: pip install -r requirements.txt
+
+# LangGraph — Agent orchestration
+langgraph>=0.2.0
+langchain-core>=0.3.0
+
+# DeepSeek — via OpenAI-compatible SDK
+openai>=1.30.0
+
+# HTTP client — PageIndex API calls
+httpx>=0.27.0
+
+# Type utilities (Python 3.11+ has these built-in, but for broader compat)
+typing-extensions>=4.10.0
+
+# Optional — for richer output formatting
+rich>=13.7.0
